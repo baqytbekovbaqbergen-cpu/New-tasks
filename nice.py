@@ -1,16 +1,17 @@
-def to_celsius(f):
-    return 5/9 * (f - 32)
+def hours_to_seconds(hours):
+    return hours *3600
 
 
+# Не трогай код ниже этой строки
 
 
+def test(hours):
+    secs = hours_to_seconds(hours)
+    print(hours, "часов — это", secs, "секунд")
 
-def test(f):
-    c = round(to_celsius(f), 2)
-    print(f, "градусов по Фаренгейту — это", c, "градусов по Цельсию")
 
-
+test(10)
+test(1)
+test(25)
 test(100)
-test(88)
-test(104)
-test(112)
+test(33)
